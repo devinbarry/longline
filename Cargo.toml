@@ -4,6 +4,8 @@ version = "0.21.1"
 edition = "2021"
 description = "System-installed safety hook for Claude Code and Codex CLI"
 license = "MIT"
+# Only what the crate needs; everything else stays out of crates.io.
+include = ["/src/**/*", "/rules/**/*", "/Cargo.toml", "/Cargo.lock", "/README.md", "/CHANGELOG.md", "/LICENSE"]
 repository = "https://github.com/devinbarry/longline"
 publish = false
 
