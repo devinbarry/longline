@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.21.2] - 2026-10-09
+
+### Security
+
+- **Dependency updates.** Updated `anyhow` and `crossbeam-epoch` past
+  RUSTSEC-2026-0190 and RUSTSEC-2026-0204. `cargo audit` and a Trivy scan are
+  clean.
+
+### Changed
+
+- **Smaller crate.** The published crate contains only the source, the
+  embedded rules, the manifest, the lockfile, the README, the changelog and the
+  licence.
+- **Release workflow.** GitHub Actions are pinned by commit.
+- **Test fixtures.** Use a documentation address and neutral paths.
+
 ## [0.21.1] - 2026-07-21
 
 ### Added
