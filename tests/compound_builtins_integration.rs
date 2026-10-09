@@ -41,7 +41,7 @@ fn test_break_in_pytest_retry_loop_allows() {
 /// (audit log, review-harness preamble pattern)
 #[test]
 fn test_cd_or_exit_guard_allows() {
-    let cmd = r#"cd /Users/user/git/tools/longline || exit 1; echo done"#;
+    let cmd = r#"cd /Users/user/src/longline || exit 1; echo done"#;
     let result = run_claude_hook("Bash", cmd);
     assert_eq!(result.exit_code, 0);
     result.assert_claude_decision("allow");

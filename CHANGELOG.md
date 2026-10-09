@@ -1111,9 +1111,9 @@ No runtime behaviour changes outside `gh` policy.
 - **Commit and tag message rewrite.** `--replace-message` is applied
   alongside `--replace-text` so the same redaction table covers blob
   content AND commit / tag message bodies.
-- **Replacement-table fixes.** Added `example.invalid` and `git-host`
-  entries with longest-first ordering. Without these,
-  `example.invalid` would partial-redact to `git-host.REDACTED.co`.
+- **Replacement-table fixes.** Added the internal Git host's full name
+  and short name with longest-first ordering. Without them, the full host
+  name would only be partly redacted.
 - **Cross-pipeline serialization.** Added `resource_group: github-mirror`
   on `sync_to_github` so close-together tag pipelines can't race the
   GitHub force-push. One-time operator setup
