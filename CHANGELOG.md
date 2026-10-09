@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.21.3] - 2026-10-09
+
+### Changed
+
+- **Release tooling only.** 0.21.2 was tagged but never published; this
+  release carries its changes. No change to the program.
+
 ## [0.21.2] - 2026-10-09
 
 ### Security
